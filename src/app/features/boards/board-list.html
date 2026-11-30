@@ -149,10 +149,10 @@
   } @else if (cards().length === 0) {
     <div class="empty">
       @if (canCreate()) {
-        <tc-first-use caption="No boards yet" label="Start a board for your next retro or plan"></tc-first-use>
+        <tc-page-state status="first-use" caption="No boards yet" label="Start a board for your next retro or plan"></tc-page-state>
         <tc-button label="Create your first board" variant="secondary" [loading]="creating()" (click)="picking.set(true)"></tc-button>
       } @else {
-        <tc-first-use caption="No boards yet" label="Boards shared with you show up here"></tc-first-use>
+        <tc-page-state status="first-use" caption="No boards yet" label="Boards shared with you show up here"></tc-page-state>
       }
     </div>
   } @else {
