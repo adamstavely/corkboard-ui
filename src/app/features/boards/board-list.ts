@@ -8,7 +8,7 @@ import { Router } from '@angular/router';
 import { Dialog } from '@adamstavely/trenchcoat/angular/dialog';
 import { Button } from '@adamstavely/trenchcoat/angular/button';
 import { CollectionCard } from '@adamstavely/trenchcoat/angular/collection-card';
-import { FirstUse } from '@adamstavely/trenchcoat/angular/first-use';
+import { PageState } from '@adamstavely/trenchcoat/angular/page-state';
 import { Select } from '@adamstavely/trenchcoat/angular/select';
 import { Skeleton } from '@adamstavely/trenchcoat/angular/shimmer-loader';
 import { Api } from '../../api/generated/api';
@@ -48,7 +48,7 @@ function focusSoon(el: HTMLElement | undefined): void {
 
 @Component({
   selector: 'app-board-list',
-  imports: [Button, CollectionCard, Dialog, FirstUse, Select, Skeleton, Icon],
+  imports: [Button, CollectionCard, Dialog, PageState, Select, Skeleton, Icon],
   templateUrl: './board-list.html',
   styleUrl: './board-list.css',
 })
